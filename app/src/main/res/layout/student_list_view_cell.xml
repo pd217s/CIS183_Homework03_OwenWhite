@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/STLA_tv_firstNameHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/aldrich"
+        android:text="First Name"
+        android:textColor="@color/material_dynamic_neutral80"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/STL_tv_usernameEdit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/aldrich"
+        android:text="TextView"
+        android:textColor="@color/material_dynamic_neutral80"
+        app:layout_constraintStart_toStartOf="@+id/STLA_tv_lnameEdit"
+        app:layout_constraintTop_toBottomOf="@+id/STLA_tv_lnameEdit" />
+
+    <TextView
+        android:id="@+id/STLA_tv_lnameEdit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="1dp"
+        android:fontFamily="@font/aldrich"
+        android:text="TextView"
+        android:textColor="@color/material_dynamic_neutral80"
+        app:layout_constraintStart_toStartOf="@+id/STLA_tv_fnameEdit"
+        app:layout_constraintTop_toBottomOf="@+id/STLA_tv_fnameEdit" />
+
+    <TextView
+        android:id="@+id/STLA_tv_fnameEdit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:text="TextView"
+        android:textColor="@color/material_dynamic_neutral80"
+        app:layout_constraintStart_toEndOf="@+id/STLA_tv_firstNameHeader"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/STLA_tv_usernameHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="54dp"
+        android:layout_marginEnd="5dp"
+        android:fontFamily="@font/aldrich"
+        android:text="Username"
+        android:textColor="@color/material_dynamic_neutral80"
+        app:layout_constraintEnd_toEndOf="@+id/STLA_tv_lastNameHeader"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/STLA_tv_lastNameHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="2dp"
+        android:fontFamily="@font/aldrich"
+        android:text="Last Name"
+        android:textColor="@color/material_dynamic_neutral80"
+        app:layout_constraintBottom_toTopOf="@+id/STLA_tv_usernameHeader"
+        app:layout_constraintStart_toStartOf="@+id/STLA_tv_firstNameHeader" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

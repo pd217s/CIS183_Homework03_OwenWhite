@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/material_dynamic_neutral10">
+
+    <EditText
+        android:id="@+id/editStudent_pt_v_email"
+        android:layout_width="129dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="46dp"
+        android:ems="10"
+        android:inputType="text"
+        android:textColor="@color/material_dynamic_primary80"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_tv_v_email" />
+
+    <TextView
+        android:id="@+id/editStudent_tv_v_lastName"
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="27dp"
+        android:layout_marginTop="19dp"
+        android:text="last Name"
+        android:textColor="@color/material_dynamic_primary60"
+        android:textSize="24sp"
+        app:layout_constraintStart_toEndOf="@+id/editStudent_tv_v_firstName"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/editStudent_tv_v_gpa"
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="29dp"
+        android:layout_marginTop="44dp"
+        android:text="gpa"
+        android:textColor="@color/material_dynamic_primary60"
+        android:textSize="24sp"
+        app:layout_constraintStart_toEndOf="@+id/editStudent_tv_v_email"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_sp_v_major" />
+
+    <EditText
+        android:id="@+id/editStudent_pt_v_gpa"
+        android:layout_width="129dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="30dp"
+        android:ems="10"
+        android:inputType="number|numberDecimal"
+        android:textColor="@color/material_dynamic_primary80"
+        app:layout_constraintStart_toEndOf="@+id/editStudent_pt_v_email"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_tv_v_gpa" />
+
+    <TextView
+        android:id="@+id/editStudent_tv_v_major"
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="19dp"
+        android:text="major"
+        android:textColor="@color/material_dynamic_primary60"
+        android:textSize="24sp"
+        app:layout_constraintStart_toEndOf="@+id/editStudent_tv_v_age"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_pt_v_lastName" />
+
+    <TextView
+        android:id="@+id/editStudent_tv_v_email"
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="46dp"
+        android:layout_marginTop="25dp"
+        android:text="emai"
+        android:textColor="@color/material_dynamic_primary60"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_pt_v_age" />
+
+    <EditText
+        android:id="@+id/editStudent_pt_v_firstName"
+        android:layout_width="129dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="48dp"
+        android:ems="10"
+        android:inputType="text"
+        android:textColor="@color/material_dynamic_primary80"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_tv_v_firstName" />
+
+    <TextView
+        android:id="@+id/editStudent_tv_v_firstName"
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="19dp"
+        android:text="FirstName"
+        android:textColor="@color/material_dynamic_primary60"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editStudent_pt_v_lastName"
+        android:layout_width="129dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="28dp"
+        android:ems="10"
+        android:inputType="text"
+        android:textColor="@color/material_dynamic_primary80"
+        app:layout_constraintStart_toEndOf="@+id/editStudent_pt_v_firstName"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_tv_v_lastName" />
+
+    <TextView
+        android:id="@+id/editStudent_tv_v_age"
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="47dp"
+        android:layout_marginTop="19dp"
+        android:text="age"
+        android:textColor="@color/material_dynamic_primary60"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_pt_v_firstName" />
+
+    <EditText
+        android:id="@+id/editStudent_pt_v_age"
+        android:layout_width="129dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="47dp"
+        android:ems="10"
+        android:inputType="number"
+        android:textColor="@color/material_dynamic_primary80"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_tv_v_age" />
+
+    <Button
+        android:id="@+id/editStudent_btn_v_back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="280dp"
+        android:text="Back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_pt_v_email" />
+
+    <Button
+        android:id="@+id/editStudent_btn_v_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="93dp"
+        android:layout_marginTop="280dp"
+        android:text="Save"
+        app:layout_constraintStart_toEndOf="@+id/editStudent_btn_v_back"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_pt_v_gpa" />
+
+    <Spinner
+        android:id="@+id/editStudent_sp_v_major"
+        android:layout_width="130dp"
+        android:layout_height="25dp"
+        android:layout_marginStart="29dp"
+        android:background="@color/material_dynamic_primary60"
+        android:backgroundTint="@color/material_dynamic_primary70"
+        app:layout_constraintStart_toEndOf="@+id/editStudent_pt_v_age"
+        app:layout_constraintTop_toBottomOf="@+id/editStudent_tv_v_major" />
+
+    <TextView
+        android:id="@+id/editStudent_tv_v_errorDisplay"
+        android:layout_width="112dp"
+        android:layout_height="30dp"
+        android:fontFamily="sans-serif-black"
+        android:text="INVALID INPUT"
+        android:textColor="@android:color/holo_red_light"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="149dp"
+        tools:layout_editor_absoluteY="459dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

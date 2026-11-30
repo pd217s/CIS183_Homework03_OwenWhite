@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/material_dynamic_neutral10">
+
+    <TextView
+        android:id="@+id/addMajor_tv_v_errorDisplay"
+        android:layout_width="241dp"
+        android:layout_height="46dp"
+        android:layout_marginStart="85dp"
+        android:layout_marginTop="87dp"
+        android:text="INVALID INPUT"
+        android:textColor="@android:color/holo_red_light"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/addMajor_pt_v_prefix" />
+
+    <EditText
+        android:id="@+id/addMajor_pt_v_name"
+        android:layout_width="234dp"
+        android:layout_height="57dp"
+        android:layout_marginStart="56dp"
+        android:ems="10"
+        android:inputType="text"
+        android:textColor="@color/material_dynamic_primary60"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/addMajor_tv_v_name" />
+
+    <TextView
+        android:id="@+id/addMajor_tv_v_prefix"
+        android:layout_width="115dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="56dp"
+        android:layout_marginTop="16dp"
+        android:text="prefix"
+        android:textColor="@color/material_dynamic_primary60"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/addMajor_pt_v_name" />
+
+    <Button
+        android:id="@+id/addMajor_btn_v_save"
+        android:layout_width="158dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="252dp"
+        android:text="save"
+        app:cornerRadius="9px"
+        app:layout_constraintStart_toEndOf="@+id/addMajor_btn_v_back"
+        app:layout_constraintTop_toBottomOf="@+id/addMajor_pt_v_prefix" />
+
+    <TextView
+        android:id="@+id/addMajor_tv_v_name"
+        android:layout_width="215dp"
+        android:layout_height="49dp"
+        android:layout_marginStart="56dp"
+        android:layout_marginTop="104dp"
+        android:text="name"
+        android:textColor="@color/material_dynamic_primary60"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/addMajor_pt_v_prefix"
+        android:layout_width="231dp"
+        android:layout_height="86dp"
+        android:layout_marginStart="57dp"
+        android:ems="10"
+        android:inputType="text"
+        android:textColor="@color/material_dynamic_primary60"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/addMajor_tv_v_prefix" />
+
+    <Button
+        android:id="@+id/addMajor_btn_v_back"
+        android:layout_width="160dp"
+        android:layout_height="98dp"
+        android:layout_marginStart="44dp"
+        android:layout_marginTop="253dp"
+        android:text="back"
+        app:cornerRadius="9px"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/addMajor_pt_v_prefix" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

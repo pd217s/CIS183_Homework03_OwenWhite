@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/material_dynamic_neutral10">
+
+    <ListView
+        android:id="@+id/searchForStudent_lv_v_studentList"
+        android:layout_width="395dp"
+        android:layout_height="408dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="48dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/searchForStudent_btn_v_search">
+
+    </ListView>
+
+    <Button
+        android:id="@+id/searchForStudent_btn_v_back"
+        android:layout_width="410dp"
+        android:layout_height="88dp"
+        android:text="back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/searchForStudent_lv_v_studentList" />
+
+    <EditText
+        android:id="@+id/searchForStudent_pt_v_searchKey2"
+        android:layout_width="199dp"
+        android:layout_height="43dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="4dp"
+        android:ems="10"
+        android:inputType="text"
+        android:textColor="@color/material_dynamic_primary80"
+        app:layout_constraintStart_toEndOf="@+id/searchForStudent_pt_v_searchKey"
+        app:layout_constraintTop_toBottomOf="@+id/searchForStudent_sp_v_selectType" />
+
+    <EditText
+        android:id="@+id/searchForStudent_pt_v_searchKey"
+        android:layout_width="199dp"
+        android:layout_height="43dp"
+        android:layout_marginStart="1dp"
+        android:ems="10"
+        android:inputType="text"
+        android:textColor="@color/material_dynamic_primary80"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/searchForStudent_sp_v_selectType" />
+
+    <Spinner
+        android:id="@+id/searchForStudent_sp_v_selectType"
+        android:layout_width="409dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="1dp"
+        android:background="@color/material_dynamic_primary80"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/searchForStudent_v_title" />
+
+    <TextView
+        android:id="@+id/searchForStudent_v_title"
+        android:layout_width="195dp"
+        android:layout_height="42dp"
+        android:layout_marginStart="108dp"
+        android:layout_marginTop="4dp"
+        android:text="Find Student"
+        android:textColor="@color/material_dynamic_primary80"
+        android:textSize="34sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/searchForStudent_btn_v_search"
+        android:layout_width="292dp"
+        android:layout_height="58dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="2dp"
+        android:text="Search"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/searchForStudent_pt_v_searchKey2" />
+
+    <Spinner
+        android:id="@+id/searchForStudent_sp_v_major"
+        android:layout_width="409dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:background="@color/material_dynamic_primary80"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/searchForStudent_pt_v_searchKey" />
+
+    <TextView
+        android:id="@+id/searchForStudent_tv_v_errorDisplay"
+        android:layout_width="174dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="92dp"
+        android:layout_marginTop="16dp"
+        android:text="INVALID INPUT"
+        android:textColor="@android:color/holo_red_light"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/searchForStudent_btn_v_search" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
